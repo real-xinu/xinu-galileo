@@ -66,7 +66,7 @@ int32	cmdlookup(char *name) {
 /*	     The entire pipeline can be run in background by ending the	*/
 /*	     line with an ampersand, "&".  The syntax is:		*/
 /*									*/
-/*		   seg [ pipe seg ]*  [ out_redir ]  [ & ]		*/
+/*		 seg [in_redir ]  [ pipe seg ]*  [ out_redir ]  [ & ]	*/
 /*	     where:							*/
 /*									*/
 /*		pipe is		|					*/
